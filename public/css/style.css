@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    height: 60px;
+    background-color: #720606;
+
+    display: flex;
+    align-items: center;       /* tengah vertikal */
+    justify-content: center;   /* tengah horizontal */
+
+    color: aliceblue;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 20px;
+}
+/* WRAPPER CONTENT */
+.wrapper {
+    flex: 1; /* ini bikin footer turun */
+    display: flex;
+    justify-content: center;
+    align-items:flex-start;
+    padding-top: 10px;
+    background-color: #f4cfb9;
+
+}
+
+/* HOME CONTENT */
+
+.home-img {
+    display: block;       /* penting */
+    text-align: center;   /* TENGAH */
+    max-width: 100%;
+    height: auto;         /* tidak gepeng */
+}
+
+.home {
+    text-align: center;
+    padding-top: 10px;
+    
+}
+
+.home h1 {
+    font-size: 48px;
+    
+}
+
+.home p {
+    font-size: 20px;
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: #720606;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    color:aliceblue;
+}
